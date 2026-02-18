@@ -1,0 +1,126 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background: linear-gradient(to bottom right, rgb(46, 45, 45), rgb(0, 0, 0));
+  padding: 20px;
+  color: white;
+}
+
+section {
+  height: 100%;
+  width: 350px;
+  margin: auto;
+  border-radius: 20px;
+  /* overflow: hidden; */
+}
+
+.allReels {
+  height: 100%;
+  width: 100%;
+  background-color: #fff;
+  overflow: auto;
+
+  scroll-snap-type: y mandatory;
+  scroll-behavior: smooth;
+}
+
+.allReels::-webkit-scrollbar {
+  display: none;
+}
+
+.reel {
+  height: 100%;
+  width: 100%;
+
+  position: relative;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+
+.reel video {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.bottom {
+  background: linear-gradient(rgba(0, 0, 0, 0), rgba(20, 20, 20, 0.948));
+  background-color: transparent;
+
+  position: absolute;
+  bottom: 0;
+  padding: 20px 30px;
+  height: 20%;
+  width: 100%;
+}
+
+.bottom .user {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.user img {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+h3 {
+  font-size: 15px;
+}
+
+button {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 2px solid rgb(255, 255, 255);
+  color: white;
+  background-color: transparent;
+  cursor: pointer;
+  transition: all ease 0.2s;
+}
+
+button:active {
+  scale: 0.9;
+}
+
+.right {
+  padding: 30px;
+  position: absolute;
+  right: 0;
+  bottom: 30%;
+  /* transform: translateX(100%); */
+  /* background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.948)); */
+  background: transparent;
+  width: 50px;
+  height: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+}
+
+.right i {
+  cursor: pointer;
+  font-size: 25px;
+}
+
+.right > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
