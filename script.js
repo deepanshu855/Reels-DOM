@@ -137,7 +137,7 @@ reels.forEach(function (elem) {
           </div>
           <div class="right">
             <div class="like">
-              ${elem.isLiked ? '<i class="ri-heart-3-line"></i>' : '<i class="ri-heart-3-fill"></i>'}
+              ${elem.isLiked ? '<i class="ri-heart-3-line"></i>' : '<i class="ri-heart-3-fill liked"></i>'}
               <h4>${elem.likeCount}</h4>
             </div>
             <div class="comment">

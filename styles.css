@@ -124,3 +124,7 @@ button:active {
   justify-content: center;
   align-items: center;
 }
+
+.liked{
+  color: red;
+}
